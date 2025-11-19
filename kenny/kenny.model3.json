@@ -1,12 +1,12 @@
 {
 	"Version": 3,
 	"FileReferences": {
-		"Moc": "可妮.moc3",
+		"Moc": "kenny.moc3",
 		"Textures": [
-			"可妮.4096/texture_00.png"
+			"kenny.4096/texture_00.png"
 		],
-		"Physics": "可妮.physics3.json",
-		"DisplayInfo": "可妮.cdi3.json"
+		"Physics": "kenny.physics3.json",
+		"DisplayInfo": "kenny.cdi3.json"
 	},
 	"Groups": [
 		{
